@@ -1,0 +1,8 @@
+Enter a whole number, a space, and C or F (ie 100 F converts to Cells): 100 c
+100.000000C converted is: 212.0F
+Do you want to calculate another temp? If so, enter yes
+yes
+Enter a whole number, a space, and C or F (ie 100 F converts to Cells): 50 c
+50.000000C converted is: 122.0F
+Do you want to calculate another temp? If so, enter yes
+no

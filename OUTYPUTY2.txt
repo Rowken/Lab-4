@@ -1,0 +1,8 @@
+Enter words to test for palindromes, ensure last word is quit: poop robot java lala cool hey dada quit
+poop does not work.
+robot does not work.
+java works.
+lala works.
+cool does not work.
+hey does not work.
+dada works.
